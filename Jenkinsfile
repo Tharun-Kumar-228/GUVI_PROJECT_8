@@ -18,13 +18,13 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'npm install'
+                sh 'npm install'
             }
         }
 
         stage('Run Tests') {
             steps {
-                bat 'npm run test:ci'
+                sh 'npm run test:ci'
             }
             post {
                 always {
@@ -36,14 +36,14 @@ pipeline {
         stage('Build Docker Image') {
             steps {
                 // Assuming Docker is available on the Jenkins agent
-                bat 'docker build -t task-manager-app:latest .'
+                sh 'docker build -t task-manager-app:latest .'
             }
         }
 
         stage('Deploy') {
             steps {
                 // Example of starting the app locally using Docker Compose in Jenkins
-                bat 'docker-compose up -d --build'
+                sh 'docker-compose up -d --build'
             }
         }
     }
