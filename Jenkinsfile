@@ -43,7 +43,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 // Example of starting the app locally using Docker Compose in Jenkins
-                sh 'docker-compose up -d --build'
+                sh 'docker compose up -d --build'
             }
         }
     }
