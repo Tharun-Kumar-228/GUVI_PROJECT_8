@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; }
+    h1 { text-align: center; }
+    #task-form { display: flex; margin-bottom: 20px; }
+    #task-input { flex-grow: 1; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px 0 0 4px; }
+    button { padding: 10px 20px; font-size: 16px; background-color: #007bff; color: white; border: none; border-radius: 0 4px 4px 0; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+    ul { list-style-type: none; padding: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
+    .completed { text-decoration: line-through; color: #888; }
+    .delete-btn { background-color: #dc3545; border-radius: 4px; }
+    .delete-btn:hover { background-color: #c82333; }
+    input[type="checkbox"] { margin-right: 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Task Manager</h1>
+  <form id="task-form">
+    <input type="text" id="task-input" placeholder="Add a new task..." required>
+    <button type="submit">Add Task</button>
+  </form>
+  <ul id="task-list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
